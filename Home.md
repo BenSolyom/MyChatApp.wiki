@@ -23,10 +23,8 @@ Missing features: Due to time and expertise constraints not all requirements hav
              * Images can only be uploaded to the Firebase storage, but cannot be retrieved.
 
 Known bugs: Some bugs were left unresolved
-             * Upon sending images (either from gallery or camera) the already loaded text messages are loaded again below 
-               the sent image
-             * The log out button brings the user to an empty activity instead of the login screen, the app has to be 
-               restarted to reach the login screen again
-             * In empty chatrooms the first message will be sent twice
+1. Upon sending images (either from gallery or camera) the already loaded text messages are loaded again below the sent image
+2. The log out button brings the user to an empty activity instead of the login screen, the app has to be restarted to reach the login screen again
+3. In empty chatrooms the first message will be sent twice
 
 The project took approximately 24-28 hours to make.
