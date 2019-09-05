@@ -4,19 +4,15 @@ The app was created using Android Studio and Firebase.
 
 The Java code is divided 4 packages: splash, login, lobby and chatroom
 
-1.  splash: * File(s): SplashActivity.java
-The splash activity, which is shown upon starting the application
+1.  splash: * File(s): SplashActivity.java ---- The splash activity, which is shown upon starting the application
 
-2.  login:  * File(s): LoginActivity.java
-            * The Login activity, providing the options to log in with either a Facebook or a Google account
+2.  login:  * File(s): LoginActivity.java ---- The Login activity, providing the options to log in with either a Facebook or a Google account
 
-3.  lobby:  * File(s): Chatroom.java, ChatroomAdapter.java, ChatroomLobbyActivity.java
-            * ChatroomLobbyActivity provides the list of predefined chatrooms in the application, using a Recycle View
+3.  lobby:  * File(s): Chatroom.java, ChatroomAdapter.java, ChatroomLobbyActivity.java ---- ChatroomLobbyActivity provides the list of predefined chatrooms in the application, using a Recycle View
               (populated by ChatroomAdapter, with Chatroom objects) The user can enter any chatroom and send/receive 
               messages there
 
-4.  chatroom: * File(s): Message.java, MessageAdapter.java, ChatActivity.java
-              * ChatActivity provides chat functionality in a chatroom, making it possible for the user to send, receive 
+4.  chatroom: * File(s): Message.java, MessageAdapter.java, ChatActivity.java ---- ChatActivity provides chat functionality in a chatroom, making it possible for the user to send, receive 
                 messages (all messages are stored in a Firebase database), and upload images. The conversations are 
                 displayed using a Recycle View (populated by ChatroomAdapter, with Chatroom objects) The user can enter 
                 any chatroom and send/receive messages there
