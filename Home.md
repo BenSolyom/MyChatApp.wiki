@@ -18,9 +18,9 @@ The Java code is divided 4 packages: splash, login, lobby and chatroom
                 any chatroom and send/receive messages there
 
 Missing features: Due to time and expertise constraints not all requirements have been fulfilled.
-             * Can't load more messages in a chat room by scrolling
-             * Push functionality not implemented
-             * Images can only be uploaded to the Firebase storage, but cannot be retrieved.
+1. Can't load more messages in a chat room by scrolling
+2. Push functionality not implemented
+3. Images can only be uploaded to the Firebase storage, but cannot be retrieved.
 
 Known bugs: Some bugs were left unresolved
 1. Upon sending images (either from gallery or camera) the already loaded text messages are loaded again below the sent image
