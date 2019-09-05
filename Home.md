@@ -4,7 +4,8 @@ The app was created using Android Studio and Firebase.
 
 The Java code is divided 4 packages: splash, login, lobby and chatroom
 
-1.  splash: * File(s): SplashActivity.java * The splash activity, which is shown upon starting the application
+1.  splash: * File(s): SplashActivity.java
+The splash activity, which is shown upon starting the application
 
 2.  login:  * File(s): LoginActivity.java
             * The Login activity, providing the options to log in with either a Facebook or a Google account
