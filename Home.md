@@ -1,4 +1,4 @@
-# About the My Chat App:
+# About the app:
 
 The app was created using Android Studio and Firebase. The project took approximately 24-28 hours to make.
 
