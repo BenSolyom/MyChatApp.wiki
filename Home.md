@@ -5,7 +5,6 @@ The app was created using Android Studio and Firebase. The project took approxim
 ## Utilized Firebase features
 * Authentication - For handling Facebook and Google log in.
 * Database - For storing messages sent in the chat in a database. The architecture of the database is as follows: "Messages" is the root element, which has the names of chatrooms as children (only chatrooms with at least one message record in them). The chatroom elements have message objects on their own as children, each of them identified by a unique key, and storing all the information about the messages (sender's username, text of the message, timestamp of the message, name of the containing chatroom and type of the message).
-![](https://imgur.com/a/SAX7NvX)
 * Storage - For storing images sent in the chat in a database.
 
 ## The Java code
