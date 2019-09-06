@@ -3,12 +3,12 @@
 The app was created using Android Studio and Firebase. The project took approximately 24-28 hours to make.
 
 ## Utilized Firebase features
-* Authentication - for handling Facebook and Google log in
-* Database - for storing messages sent in the chat in a database
-* Storage - for storing images sent in the chat in a database
+* Authentication - For handling Facebook and Google log in.
+* Database - For storing messages sent in the chat in a database.
+* Storage - For storing images sent in the chat in a database.
 
 ## The Java code
-The Java code is divided 4 packages: splash, login, lobby and chatroom
+The Java code is divided 4 packages: splash, login, lobby and chatroom.
 
 ### 1.  splash:
 * File(s): SplashActivity.java
@@ -34,14 +34,13 @@ The Java code is divided 4 packages: splash, login, lobby and chatroom
 ## Missing features
 
 Due to time and expertise constraints not all requirements have been fulfilled.
-* Can't load more messages in a chat room by scrolling
-* Push functionality not implemented
+* Can't load more messages in a chat room by scrolling.
+* Push functionality not implemented.
 * Images can only be uploaded to the Firebase storage, but cannot be retrieved.
-
 
 ## Known bugs
 
-Some bugs were left unresolved
-* Upon sending images (either from gallery or camera) the already loaded text messages are loaded again below the sent image
-* The log out button brings the user to an empty activity instead of the login screen, the app has to be restarted to reach the login screen again
-* In empty chatrooms the first message will be sent twice
+Some bugs were left unresolved.
+* Upon sending images (either from gallery or camera) the already loaded text messages are loaded again below the sent image.
+* The log out button brings the user to an empty activity instead of the login screen, the app has to be restarted to reach the login screen again.
+* In empty chatrooms the first message will be sent twice.
