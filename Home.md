@@ -12,19 +12,19 @@ The Java code is divided 4 packages: splash, login, lobby and chatroom
 
 ### 1.  splash:
 * File(s): SplashActivity.java
-* The splash activity, which is shown upon starting the application
+* The splash activity, which is shown upon starting the application. If the user is not logged in yet, it will start up the login activity. If the user is already logged in, it will start up the chatroom lobby activity instead.
 
 ### 2.  login:
 * File(s): LoginActivity.java
-* The Login activity, providing the options to log in with either a Facebook or a Google account
+* The Login activity, providing the options to log in with either a Facebook or a Google account. If the login is successful, the chatroom lobby activity will start up. If not, an error message is shown to the user.
 
 ### 3.  lobby:
 * File(s): Chatroom.java, ChatroomAdapter.java, ChatroomLobbyActivity.java
-* ChatroomLobbyActivity provides the list of predefined chatrooms in the application, using a Recycle View (populated by ChatroomAdapter, with Chatroom objects) The user can enter any chatroom and send/receive messages there
+* ChatroomLobbyActivity provides the list of predefined chatrooms in the application (sorted by latest message), using a Recycle View (populated by ChatroomAdapter, with Chatroom objects). The user can enter any chatroom by tapping on the chatroom item in the list. This activity also has a logout button, which logs out the user of the application.
 
 ### 4.  chatroom:
 * File(s): Message.java, MessageAdapter.java, ChatActivity.java
-* ChatActivity provides chat functionality in a chatroom, making it possible for the user to send, receive messages (all messages are stored in a Firebase database), and upload images. The conversations are displayed using a Recycle View (populated by ChatroomAdapter, with Chatroom objects) The user can enter any chatroom and send/receive messages there
+* ChatActivity provides chat functionality in a chatroom, making it possible for the user to send, receive messages (all messages are stored in a Firebase database), and upload images. The conversations are displayed using a Recycle View (populated by ChatroomAdapter, with Chatroom objects). Predefined avatar images for the sender and receiver users are also shown in the chat.
 
 ## XML files:
 * Activity layout files: activity_splash.xml, activity_login.xml, activity_chat_lobby.xml, activity_chatroom.xml
