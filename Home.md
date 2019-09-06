@@ -20,14 +20,19 @@ The Java code is divided 4 packages: splash, login, lobby and chatroom
 * File(s): Message.java, MessageAdapter.java, ChatActivity.java
 * ChatActivity provides chat functionality in a chatroom, making it possible for the user to send, receive messages (all messages are stored in a Firebase database), and upload images. The conversations are displayed using a Recycle View (populated by ChatroomAdapter, with Chatroom objects) The user can enter any chatroom and send/receive messages there
 
+XML files:
+* Activity layout files: activity_splash.xml, activity_login.xml, activity_chat_lobby.xml, activity_chatroom.xml
+* Recycleview item layout files: list_item_layout.xml (for the list of chatrooms in the lobby), message_layout.xml (for the individual chat messages in the chat)
+* Animation files: fade_in.xml, fade_out.xml (fade transition between the splash activity and the login/lobby activity)
+
 Missing features: Due to time and expertise constraints not all requirements have been fulfilled.
-1. Can't load more messages in a chat room by scrolling
-2. Push functionality not implemented
-3. Images can only be uploaded to the Firebase storage, but cannot be retrieved.
+* Can't load more messages in a chat room by scrolling
+* Push functionality not implemented
+* Images can only be uploaded to the Firebase storage, but cannot be retrieved.
 
 Known bugs: Some bugs were left unresolved
-1. Upon sending images (either from gallery or camera) the already loaded text messages are loaded again below the sent image
-2. The log out button brings the user to an empty activity instead of the login screen, the app has to be restarted to reach the login screen again
-3. In empty chatrooms the first message will be sent twice
+* Upon sending images (either from gallery or camera) the already loaded text messages are loaded again below the sent image
+* The log out button brings the user to an empty activity instead of the login screen, the app has to be restarted to reach the login screen again
+* In empty chatrooms the first message will be sent twice
 
 The project took approximately 24-28 hours to make.
